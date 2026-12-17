@@ -1,0 +1,24 @@
+{
+  "revision_date": "2026-11-25",
+  "annual_years": [
+    1997,
+    2021
+  ],
+  "early_period": [
+    1997,
+    2001
+  ],
+  "late_period": [
+    2017,
+    2021
+  ],
+  "independent_annual_rate_and_hhi_groups": 150,
+  "annual_unknown_coverage_groups_verified": 150,
+  "zero_population_diagnostic_periods": 18,
+  "all_period_rates_unchanged_at_two_decimals_in_diagnostic": true,
+  "early_highest_hhi": "HumSS",
+  "late_highest_hhi": "MhS",
+  "group_year_alignment": "Confirmed by user; matches supplied RQ3 notebook and report",
+  "teacher_formal_brief": "Course introduction, course outline and presentation order reviewed",
+  "notebook_execution": "All seven code cells executed sequentially in IPython. Separate Jupyter kernel launch is restricted by this environment."
+}

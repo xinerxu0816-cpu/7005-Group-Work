@@ -1,0 +1,15 @@
+{
+  "script_run": "passed",
+  "notebook_cells_in_ipython": "passed",
+  "jupyter_kernel_launch": "unavailable because socket binding is blocked in this environment",
+  "identical_csv_outputs": [
+    "annual_destination_hhi.csv",
+    "annual_outmigration_rates.csv",
+    "annual_unknown_gender_coverage.csv",
+    "destination_shares_all.csv",
+    "period_summary.csv",
+    "top10_destinations.csv",
+    "unknown_gender_coverage.csv"
+  ],
+  "code_cells_executed": 7
+}

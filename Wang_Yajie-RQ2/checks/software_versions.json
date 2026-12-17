@@ -1,0 +1,9 @@
+{
+  "python": "3.12.14",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "pyarrow": "26.0.1",
+  "IPython": "9.19.1",
+  "nbformat": "5.11.1"
+}

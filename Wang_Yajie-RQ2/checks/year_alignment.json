@@ -1,0 +1,33 @@
+{
+  "alignment_confirmed_by_user": "2026-11-25",
+  "annual_years": [
+    1997,
+    2021
+  ],
+  "early_period": [
+    1997,
+    2001
+  ],
+  "late_period": [
+    2017,
+    2021
+  ],
+  "late_period_outputs_identical_to_previous_package": true,
+  "source_samples": {
+    "openalex": [
+      15542,
+      179175
+    ],
+    "scopus": [
+      14557,
+      100000
+    ]
+  },
+  "annual_groups_independently_checked": 150,
+  "period_groups_checked": 18,
+  "peer_sources": {
+    "B.docx": "1c005526581e0b269e32a2cbf2ebeb4ceae99e227cee6d79058bf4ad7bf517b2",
+    "7005 report.docx": "b186723918cc07c427f10c1da7f85504ef3a8cf5ef09e9620ca1dab40aee167f",
+    "RQ3.ipynb": "0a29cb8f011758f8eddc961a74e21f0e4f64108899aec54cd0e1e94f4237f9ff"
+  }
+}

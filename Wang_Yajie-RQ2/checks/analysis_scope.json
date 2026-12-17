@@ -1,0 +1,30 @@
+{
+  "question": "How do female scholars’ international migration rates and destination patterns differ across academic fields?",
+  "primary_source": "OpenAlex",
+  "comparison_source": "Scopus",
+  "years": [
+    1997,
+    2021
+  ],
+  "early_period": [
+    1997,
+    2001
+  ],
+  "late_period": [
+    2017,
+    2021
+  ],
+  "gender_filter": "f",
+  "field_filters": [
+    "AgEnNat",
+    "HumSS",
+    "MhS"
+  ],
+  "population_denominator": "padded_population_of_researchers",
+  "outmigration_numerator": "number_of_outmigrations",
+  "destination_flow": "n_migrations grouped by area_to",
+  "period_rate": "100 * sum(outmigration events) / sum(annual female researcher population)",
+  "period_hhi": "sum((pooled destination events / pooled total events) ** 2)",
+  "excluded_years_reason": "Country population is zero from 2022 onward in the supplied files. Main analyses use a common period through 2021.",
+  "checks": "Country keys, flow keys, nonnegative counts, international flows, yearly coverage, in/out reconciliation, destination shares, and independent period calculations passed."
+}

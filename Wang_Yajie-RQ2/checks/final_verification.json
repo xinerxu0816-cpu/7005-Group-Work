@@ -1,0 +1,25 @@
+{
+  "revision_date": "2026-11-25",
+  "annual_years": [
+    1997,
+    2021
+  ],
+  "early_period": [
+    1997,
+    2001
+  ],
+  "late_period": [
+    2017,
+    2021
+  ],
+  "independently_verified_source_period_field_groups": 18,
+  "country_flow_groups_checked": 60198,
+  "all_notebook_cells_executed_in_ipython": true,
+  "notebook_cell_errors": 0,
+  "report_pages_visually_reviewed": 6,
+  "report_key_numbers_match_tables": true,
+  "annual_rate_and_hhi_groups_independently_checked": 150,
+  "annual_unknown_coverage_groups_checked": 150,
+  "late_period_tables_identical_to_previous_package": true,
+  "authentic_code_screenshots": 3
+}
