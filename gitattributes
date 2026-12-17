@@ -1,0 +1,2 @@
+# Preserve original newlines when the project is checked out on another system.
+* -text
